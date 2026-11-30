@@ -2,9 +2,63 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-11-30T02:33:13.750331"
+    "updated_at": "2026-11-30T12:21:45.657477"
   },
   "data": [
+    {
+      "title": "The first itch.io Showcase featured lots of great indie games - here's the full rundown",
+      "link": "https://www.gamingonlinux.com/2026/11/the-first-itch-io-showcase-featured-lots-of-great-indie-games-heres-the-full-rundown/",
+      "published": "Mon, 30 Nov 2026 10:16:38 +0000",
+      "snippet": "Everyone is doing a showcase now, so even the indie store itch.io got in on the action to highlights some interesting looking games.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/577407552id30304gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingon"
+    },
+    {
+      "title": "Team Cherry (Hollow Knight) launches a publishing label with three new games coming to Linux",
+      "link": "https://www.gamingonlinux.com/2026/11/team-cherry-hollow-knight-launches-a-publishing-label-with-three-new-games-coming-to-linux/",
+      "published": "Mon, 30 Nov 2026 09:22:00 +0000",
+      "snippet": "Team Cherry recently revealed the launch date for Hollow Knight: Silksong - Sea of Sorrow but they also showed off some amazing looking indie games.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1429291998id30303gol.webp\" alt /></p><p>Read the full article on <a href=\"htt"
+    },
+    {
+      "title": "Fans of XCOM really need to check out Cyber Knights: Flashpoint, with a big update and discount",
+      "link": "https://www.gamingonlinux.com/2026/11/fans-of-xcom-really-need-to-check-out-cyber-knights-flashpoint-with-a-big-update-and-discount/",
+      "published": "Mon, 30 Nov 2026 09:08:57 +0000",
+      "snippet": "Cyber Knights: Flashpoint from Trese Brothers is a rather deep turn-based squad tactics game, and it just got bigger with a nice discount too.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1959708441id30302gol.webp\" alt /></p><p>Read the full article on <a href=\"https://w"
+    },
+    {
+      "title": "The awesome looking vehicle combat game FUMES just added a big \"kinda\" Rally update",
+      "link": "https://www.gamingonlinux.com/2026/11/the-awesome-looking-vehicle-combat-game-fumes-just-added-a-big-kinda-rally-update/",
+      "published": "Mon, 30 Nov 2026 08:57:51 +0000",
+      "snippet": "With some fun retro visuals and plenty of vehicle combat action, FUMES already looked really fun and now it's quite a bit bigger.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1890015499id30301gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonli"
+    },
+    {
+      "title": "Quiet Rehabilitation is a new Half-Life 2 free expansion mod for Nova Prospekt",
+      "link": "https://www.gamingonlinux.com/2026/11/quiet-rehabilitation-is-a-new-half-life-2-free-expansion-mod-for-nova-prospekt/",
+      "published": "Mon, 30 Nov 2026 08:45:48 +0000",
+      "snippet": "Nova Prospekt gets expanded in the new free Steam mod Quiet Rehabilitation for Half-Life 2.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/448326201id30300gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/11/quiet-rehabilitation-is"
+    },
+    {
+      "title": "Worth keeping an eye on - Mondrayn is a grim JRPG with survival elements",
+      "link": "https://www.gamingonlinux.com/2026/11/worth-keeping-an-eye-on-mondrayn-is-a-grim-jrpg-with-survival-elements/",
+      "published": "Mon, 30 Nov 2026 08:29:40 +0000",
+      "snippet": "Mondrayn is a grim JRPG with survival elements where dying doesn't mean the end of your suffering.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/389361935id30299gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/11/worth-keeping-an"
+    },
+    {
+      "title": "Rebel Talos looks like a bullet heaven to watch for mecha fans",
+      "link": "https://www.gamingonlinux.com/2026/11/rebel-talos-looks-like-a-bullet-heaven-to-watch-for-mecha-fans/",
+      "published": "Mon, 30 Nov 2026 08:20:52 +0000",
+      "snippet": "Build up a powerful mecha as you slice through the hordes in the upcoming Rebel Talos.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1920156469id30298gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/11/rebel-talos-looks-like-a-bu"
+    },
+    {
+      "title": "GE-Proton 11-15 out with DXVK v3.2 and numerous bug fixes for Windows games on SteamOS / Linux",
+      "link": "https://www.gamingonlinux.com/2026/11/ge-proton-11-15-out-with-dxvk-v3-2-and-numerous-bug-fixes-for-windows-games-on-steamos-linux/",
+      "published": "Mon, 30 Nov 2026 07:58:44 +0000",
+      "snippet": "GE-Proton 11-15 is the latest release now available for the popular community maintained compatibility layer to run more games on SteamOS / Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/ge-proton_gol2.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingo"
+    },
+    {
+      "title": "Wine 11.23 brings support for ARM64 macOS, vkd3d 2.2, and more ARM64 improvements",
+      "link": "https://www.gamingonlinux.com/2026/11/wine-11-23-brings-support-for-arm64-macos-vkd3d-2-2-and-more-arm64-improvements/",
+      "published": "Mon, 30 Nov 2026 07:53:49 +0000",
+      "snippet": "Wine 11.23 is out now bringing us another step closer to the Wine 12 stable release early next year.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/wine-generic.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/11/wine-11-23-brings-support-for-"
+    },
     {
       "title": "Proton Experimental updated with fixes for Strange Brigade, FBC: Firebreak, Terminator: Dark Fate - Defiance and more",
       "link": "https://www.gamingonlinux.com/2026/11/proton-experimental-updated-with-fixes-for-strange-brigade-fbc-firebreak-terminator-dark-fate-defiance-and-more/",
@@ -40,60 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/11/itch-io-creator-day-black-friday-2026-sale-is-live/",
       "published": "Fri, 27 Nov 2026 09:58:04 +0000",
       "snippet": "A chance to give a bit more money to indie developers with interesting looking games - itch.io is running another Creator Day and Black Friday Sale.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/itch-logo.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlin"
-    },
-    {
-      "title": "Turn-based tactical football with superpowers sounds awesome in Football Tactics: Dare to Dream",
-      "link": "https://www.gamingonlinux.com/2026/11/turn-based-tactical-football-with-superpowers-sounds-awesome-in-football-tactics-dare-to-dream/",
-      "published": "Fri, 27 Nov 2026 09:21:24 +0000",
-      "snippet": "Football Tactics: Dare to Dream was recently revealed by Brightside Games, a turn-based football strategy game with superpowers.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1117117543id30289gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlin"
-    },
-    {
-      "title": "Mech roguelite shooter Tin Coffins arrives on December 7",
-      "link": "https://www.gamingonlinux.com/2026/11/mech-roguelite-shooter-tin-coffins-arrives-on-december-7/",
-      "published": "Fri, 27 Nov 2026 09:06:40 +0000",
-      "snippet": "The highly anticipated mech roguelite shooter Tin Coffins has announced its release date of December 7th with Linux support.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/22247139id30288gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com"
-    },
-    {
-      "title": "Pick up some lovely city builders in the Builders Blueprint Bundle",
-      "link": "https://www.gamingonlinux.com/2026/11/pick-up-some-lovely-city-builders-in-the-builders-blueprint-bundle/",
-      "published": "Fri, 27 Nov 2026 08:47:31 +0000",
-      "snippet": "The Builders Blueprint Humble Bundle is live and with it another interesting looking deal!<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1147737418id30287gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/11/pick-up-some-lovely-cit"
-    },
-    {
-      "title": "Sudoku meets dungeon crawling in the undead pixel-art adventure - Dungoku",
-      "link": "https://www.gamingonlinux.com/2026/11/sudoku-meets-dungeon-crawling-in-the-undead-pixel-art-adventure-dungoku/",
-      "published": "Fri, 27 Nov 2026 08:37:55 +0000",
-      "snippet": "MythicOwl (Truckful, Planetiles) have confirmed their next game is Dungoku, a blending of Sudoku meets dungeon crawling.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/644889344id30286gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/20"
-    },
-    {
-      "title": "DXVK 3.2 brings improvements for frame pacing, NVIDIA Reflex, VRAM eviction logic and more",
-      "link": "https://www.gamingonlinux.com/2026/11/dxvk-3-2-brings-improvements-for-frame-pacing-nvidia-reflex-vram-eviction-logic-and-more/",
-      "published": "Fri, 27 Nov 2026 08:26:32 +0000",
-      "snippet": "DXVK, the Vulkan-based translation layer for Direct3D 8/9/10/11 for Proton / Wine has release version 3.2 out now with more Linux gaming advancements.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/dxvk_gol2.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingon"
-    },
-    {
-      "title": "Valve update the Discounts & Events page for Black Friday sales",
-      "link": "https://www.gamingonlinux.com/2026/11/valve-update-the-discounts-events-page-for-black-friday-sales/",
-      "published": "Fri, 27 Nov 2026 08:03:53 +0000",
-      "snippet": "Valve may not directly run a Black Friday type of sale, but they did take the opportunity to upgrade the Discounts & Events page for it.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/167885521id30284gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gami"
-    },
-    {
-      "title": "Get some action in the Boomer Shooter Fanatical Bundle",
-      "link": "https://www.gamingonlinux.com/2026/11/get-some-action-in-the-boomer-shooter-fanatical-bundle/",
-      "published": "Thu, 26 Nov 2026 14:12:25 +0000",
-      "snippet": "Pick and choose what you want from the new Boomer Shooter Fanatical Bundle with plenty of highly rated games to choose from.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/11969706id30283gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com"
-    },
-    {
-      "title": "Compatibility tool manager ProtonPlus adds game support to Lutris, Faugus, Heroic Games, and Bottles",
-      "link": "https://www.gamingonlinux.com/2026/11/compatibility-tool-manager-protonplus-adds-game-support-to-lutris-faugus-heroic-games-and-bottles/",
-      "published": "Thu, 26 Nov 2026 11:48:53 +0000",
-      "snippet": "ProtonPlus is a great tool for managing all the different compatibility layers, and now it's even more useful with a fresh upgrade.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/403742928id30282gol.avif\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonl"
-    },
-    {
-      "title": "Incremental casual city-builder Clicky Islands - review",
-      "link": "https://www.gamingonlinux.com/2026/11/incremental-casual-city-builder-clicky-islands-review/",
-      "published": "Thu, 26 Nov 2026 11:14:34 +0000",
-      "snippet": "Clicky Islands is a fresh casual incremental game release from Karrot Games and Pocketpair Publishing, here's my thoughts on it.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1983371814id30272gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlin"
     }
   ]
 }
