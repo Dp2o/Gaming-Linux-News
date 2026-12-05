@@ -2,9 +2,27 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-12-05T01:36:05.559355"
+    "updated_at": "2026-12-05T09:47:42.879095"
   },
   "data": [
+    {
+      "title": "Epic Games Launcher Preview for Linux adds in GE-Proton 11-14",
+      "link": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-in-ge-proton-11-14/",
+      "published": "Sat, 05 Dec 2026 09:13:10 +0000",
+      "snippet": "Epic Games continue gradually improving the new Epic Games Launcher Preview for Linux, with more bug fixes and a nice version bump for GE-Proton.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/3513599id30346gol.webp\" alt /></p><p>Read the full article on <a href=\"https://w"
+    },
+    {
+      "title": "Proton Experimental brings fixes for Gray Zone Warfare, Warcraft III: Reforged and more",
+      "link": "https://www.gamingonlinux.com/2026/12/proton-experimental-brings-fixes-for-gray-zone-warfare-warcraft-iii-reforged-and-more/",
+      "published": "Sat, 05 Dec 2026 08:55:47 +0000",
+      "snippet": "For December 4th, Valve released another upgrade for Proton Experimental to bring more playable Windows games to SteamOS / Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1459568001id30345gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonli"
+    },
+    {
+      "title": "We're on the road to Wine 12.0 with a first release candidate",
+      "link": "https://www.gamingonlinux.com/2026/12/were-on-the-road-to-wine-12-0-with-a-first-release-candidate/",
+      "published": "Sat, 05 Dec 2026 08:50:14 +0000",
+      "snippet": "The Wine feature freeze has arrived, as work towards Wine 12.0 ramps up with a first release candidate available for testing.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/wine-generic.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/were-"
+    },
     {
       "title": "VKD3D-Proton version 3.2 out now, should enable more new games to \"just work\"",
       "link": "https://www.gamingonlinux.com/2026/12/vkd3d-proton-version-3-2-out-now-should-enable-more-new-games-to-just-work/",
@@ -76,24 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/broken-sword-the-smoking-mirror-reforged-set-to-arrive-january-21-2027/",
       "published": "Thu, 03 Dec 2026 14:00:54 +0000",
       "snippet": "Broken Sword - The Smoking Mirror: Reforged now has a release date, with it set to arrive January 21st, 2027.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/445035489id30332gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/broke"
-    },
-    {
-      "title": "Tabletop Simulator 2.0 Beta overhauls everything, bringing support for Steam Deck / Steam Machine and Steam Frame",
-      "link": "https://www.gamingonlinux.com/2026/12/tabletop-simulator-2-0-beta-overhauls-everything-bringing-support-for-steam-deck-steam-machine-and-steam-frame/",
-      "published": "Thu, 03 Dec 2026 12:39:17 +0000",
-      "snippet": "Tabletop Simulator 2.0 is now in Beta, with a huge list of changes and many parts of it modernised to bring support to more platforms too.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1737281436id30331gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.g"
-    },
-    {
-      "title": "Trench Engr. is an RTS where you're an engineer digging the dirt in WWI",
-      "link": "https://www.gamingonlinux.com/2026/12/trench-engr-is-an-rts-where-youre-an-engineer-digging-the-dirt-in-wwi/",
-      "published": "Thu, 03 Dec 2026 10:23:49 +0000",
-      "snippet": "Extra points for the interesting and unique idea here - you're the one building the trenches in Trench Engr.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1274444594id30330gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/trenc"
-    },
-    {
-      "title": "Neon Quarry is a 3D brick breaker incremental with Stanley Parable-style narration",
-      "link": "https://www.gamingonlinux.com/2026/12/neon-quarry-is-a-3d-brick-breaker-incremental-with-stanley-parable-style-narration/",
-      "published": "Thu, 03 Dec 2026 09:57:57 +0000",
-      "snippet": "Incrementals seem to be all the rage right now - there's so many releasing all the time and Neon Quarry looks like it will be a good time.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1923555766id30329gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.g"
     }
   ]
 }
