@@ -2,9 +2,63 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-12-07T04:28:25.999749"
+    "updated_at": "2026-12-07T16:03:37.504161"
   },
   "data": [
+    {
+      "title": "KILLDOZER SIMULATOR, a crazy destruction roguelite - review",
+      "link": "https://www.gamingonlinux.com/2026/12/killdozer-simulator-a-crazy-destruction-roguelite-review/",
+      "published": "Mon, 07 Dec 2026 15:01:08 +0000",
+      "snippet": "KILLDOZER SIMULATOR is one for fans of chaos and total destruction. Here's my thoughts on the top-down roguelite.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/894241099id30356gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/k"
+    },
+    {
+      "title": "The ace fast-paced roguelike Enter the Chronosphere hits 1.0 on January 20",
+      "link": "https://www.gamingonlinux.com/2026/12/the-ace-fast-paced-roguelike-enter-the-chronosphere-hits-1-0-on-january-20/",
+      "published": "Mon, 07 Dec 2026 11:15:51 +0000",
+      "snippet": "Nothing moves until you move in the action-focused roguelike Enter the Chronosphere, with a release date announced for January 20th.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/398468278id30355gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingon"
+    },
+    {
+      "title": "Get some really great games in the Award Nomination Bundle 2026",
+      "link": "https://www.gamingonlinux.com/2026/12/get-some-really-great-games-in-the-award-nomination-bundle-2026/",
+      "published": "Mon, 07 Dec 2026 10:23:44 +0000",
+      "snippet": "They may not have won the awards they wanted, but the games included in the Award Nomination Humble Bundle 2026 all look great.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1223683694id30354gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinu"
+    },
+    {
+      "title": "Here's everything from the Wholesome Snack 2026 event",
+      "link": "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event/",
+      "published": "Mon, 07 Dec 2026 09:41:41 +0000",
+      "snippet": "Wholesome Snack 2026 aired recently showing off plenty of warm and cosy casual games - here's all that was shown off during the event.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1107008049id30353gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamin"
+    },
+    {
+      "title": "Electronic Arts (EA) are exploring bringing Javelin Anticheat support to SteamOS",
+      "link": "https://www.gamingonlinux.com/2026/12/electronic-arts-ea-are-exploring-bringing-javelin-anticheat-support-to-steamos/",
+      "published": "Mon, 07 Dec 2026 08:41:26 +0000",
+      "snippet": "In a newer job listing, Electronic Arts (EA) are on the hunt for a Senior Manager for Anti-Cheat Engineering which includes work for SteamOS Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/106931350id30352gol.webp\" alt /></p><p>Read the full article on <a href=\"https"
+    },
+    {
+      "title": "Faugus Launcher brings Epic Games Store support",
+      "link": "https://www.gamingonlinux.com/2026/12/faugus-launcher-brings-epic-games-store-support/",
+      "published": "Mon, 07 Dec 2026 08:31:10 +0000",
+      "snippet": "Faugus Launcher continues speedy improvements to bring support for the Epic Games Store on Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1203751445id30351gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/faugus-launcher-"
+    },
+    {
+      "title": "D7VK v2.5 brings more improvements for classic Direct3D games on Linux",
+      "link": "https://www.gamingonlinux.com/2026/12/d7vk-v2-5-brings-more-improvements-for-classic-direct3d-games-on-linux/",
+      "published": "Mon, 07 Dec 2026 08:17:16 +0000",
+      "snippet": "D7VK for Direct3D 7, 6, 5 and 3 on Linux with Wine / Proton continues getting even better to improve retro gaming.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1059248956id30350gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12"
+    },
+    {
+      "title": "ProtonPlus v0.6.10 adds easy Steam launch options searching",
+      "link": "https://www.gamingonlinux.com/2026/12/protonplus-v0-6-10-adds-easy-steam-launch-options-searching/",
+      "published": "Mon, 07 Dec 2026 08:07:15 +0000",
+      "snippet": "ProtonPlus, the excellent tool to manage various different versions of Proton across multiple launchers has a really nice new upgrade.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/proton%20logo%20official.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonli"
+    },
+    {
+      "title": "GE-Proton 11-17 brings plenty more Wayland fixes",
+      "link": "https://www.gamingonlinux.com/2026/12/ge-proton-11-17-brings-plenty-more-wayland-fixes/",
+      "published": "Mon, 07 Dec 2026 08:01:24 +0000",
+      "snippet": "GE-Proton 11-17 has released with the usual assorted improvements for running more Windows games on Linux / SteamOS.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/ge-proton_gol2.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/ge-proton-1"
+    },
     {
       "title": "Heroic Games Launcher 3.0 Beta 2 is another feature-filled update",
       "link": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-2-is-another-feature-filled-update/",
@@ -40,60 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/heres-what-was-announced-during-devolver-direct-2026/",
       "published": "Fri, 04 Dec 2026 10:44:37 +0000",
       "snippet": "Devolver Digital went all Charlie and the Chocolate Factory on us for their December 3rd, 2026 Devolver Direct.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/devolver-digital-2026-logo_gol2_677b1008.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.co"
-    },
-    {
-      "title": "Bazzite Linux gets a quick 'Fortnite Update' release to support Easy Anti-Cheat V2",
-      "link": "https://www.gamingonlinux.com/2026/12/bazzite-linux-gets-a-quick-fortnite-update-release-to-support-easy-anti-cheat-v2/",
-      "published": "Fri, 04 Dec 2026 10:28:35 +0000",
-      "snippet": "Bazzite Linux, the popular choice for many different PC gaming handhelds and media PCs has a new release out, improving the Fortnite Beta on Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/bazzite.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux."
-    },
-    {
-      "title": "Dispatch is now confirmed to be getting a second season",
-      "link": "https://www.gamingonlinux.com/2026/12/dispatch-is-now-confirmed-to-be-getting-a-second-season/",
-      "published": "Fri, 04 Dec 2026 09:18:08 +0000",
-      "snippet": "AdHoc Studio have confirmed that Season 2 of Dispatch is coming, but it's in the early stages right now.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/2084410330id30340gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/dispatch-"
-    },
-    {
-      "title": "Marvel's Iron Man from Motive Studio and Electronic Arts set for a 2027 release",
-      "link": "https://www.gamingonlinux.com/2026/12/marvels-iron-man-from-motive-studio-and-electronic-arts-set-for-a-2027-release/",
-      "published": "Fri, 04 Dec 2026 09:00:25 +0000",
-      "snippet": "With a new trailer and a PC release confirmed, Marvel's Iron Man from Motive Studio and Electronic Arts is now set for a 2027 release.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/487533202id30339gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gaming"
-    },
-    {
-      "title": "Microsoft / Activision acquire Methodical Games to build the next Halo",
-      "link": "https://www.gamingonlinux.com/2026/12/microsoft-activision-acquire-methodical-games-to-build-the-next-halo/",
-      "published": "Fri, 04 Dec 2026 08:48:10 +0000",
-      "snippet": "While it's a long time away so we don't know if it will see a PC release (one can hope), Methodical Games have been chosen to build the next Halo game.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/2117029455id30338gol.webp\" alt /></p><p>Read the full article on <a href=\""
-    },
-    {
-      "title": "Alien Trilogy: Definitive Edition announced by Atari and Nightdive",
-      "link": "https://www.gamingonlinux.com/2026/12/alien-trilogy-definitive-edition-announced-by-atari-and-nightdive/",
-      "published": "Fri, 04 Dec 2026 08:30:22 +0000",
-      "snippet": "Now this you can inject right into my veins - Alien Trilogy: Definitive Edition is coming from Atari and Nightdive Studios.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1032012584id30337gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.co"
-    },
-    {
-      "title": "Palworld Side by Side update launches December 15",
-      "link": "https://www.gamingonlinux.com/2026/12/palworld-side-by-side-update-launches-december-15/",
-      "published": "Fri, 04 Dec 2026 08:19:08 +0000",
-      "snippet": "Palworld: Side by Side, the version 1.1 update for the open-world survival crafting and monster-collecting game Palworld, will launch on December 15, 2026.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1155598102id30336gol.webp\" alt /></p><p>Read the full article on <a hr"
-    },
-    {
-      "title": "Creature-collector Cassette Beasts 2002 arrives March 4",
-      "link": "https://www.gamingonlinux.com/2026/12/creature-collector-cassette-beasts-2002-arrives-march-4/",
-      "published": "Fri, 04 Dec 2026 08:10:51 +0000",
-      "snippet": "Get your tapes ready as Cassette Beasts 2002 from Raw Fury and Bytten Studio is now set for release on March 4th, 2027.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/928317620id30335gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/202"
-    },
-    {
-      "title": "Prison Architect 2 is coming sometime in Spring 2027",
-      "link": "https://www.gamingonlinux.com/2026/12/prison-architect-2-is-coming-sometime-in-spring-2027/",
-      "published": "Fri, 04 Dec 2026 08:01:51 +0000",
-      "snippet": "During the PC Gaming Show: Most Wanted 2026 - Paradox Interactive revealed that Prison Architect 2 is coming sometime in Spring 2027 with a new trailer.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/623867543id30334gol.webp\" alt /></p><p>Read the full article on <a href=\""
-    },
-    {
-      "title": "W4 Games donated console porting tech to the Godot Engine foundation (so it's now free)",
-      "link": "https://www.gamingonlinux.com/2026/12/w4-games-donated-console-porting-tech-to-the-godot-engine-foundation-so-its-now-free/",
-      "published": "Fri, 04 Dec 2026 07:48:57 +0000",
-      "snippet": "One more reason for game developers to pick Godot Engine - the console porting tech is now available free to any authorised developer.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1563966569id30333gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamin"
     }
   ]
 }
