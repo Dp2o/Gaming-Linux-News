@@ -2,9 +2,75 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-12-08T05:02:01.358369"
+    "updated_at": "2026-12-08T16:44:03.888187"
   },
   "data": [
+    {
+      "title": "DXVK 3.2.1 brings improvements for Dawn of War 4, DayZ, Warhammer 40k: Darktide and more",
+      "link": "https://www.gamingonlinux.com/2026/12/dxvk-3-2-1-brings-improvements-for-dawn-of-war-4-dayz-warhammer-40k-darktide-and-more/",
+      "published": "Tue, 08 Dec 2026 14:07:24 +0000",
+      "snippet": "DXVK is the Vulkan-based translation layer for Direct3D 8/9/10/11 which Valve's Proton uses, and the 3.2.1 release is out now.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1986301994id30368gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux"
+    },
+    {
+      "title": "Skarven is an upcoming narrative FPS that looks like it has the juice",
+      "link": "https://www.gamingonlinux.com/2026/12/skarven-is-an-upcoming-narrative-fps-that-looks-like-it-has-the-juice/",
+      "published": "Tue, 08 Dec 2026 13:28:54 +0000",
+      "snippet": "Skarven is a recent standout that needs to be on your radar if you like the sound of a retro-fuelled boomer shooter with a narrative.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1850427250id30367gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gaming"
+    },
+    {
+      "title": "Couchmaster CYPAD review - a cushion turned out to be one of my favourite things of 2026",
+      "link": "https://www.gamingonlinux.com/2026/12/couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-my-favourite-things-of-2026/",
+      "published": "Tue, 08 Dec 2026 12:00:23 +0000",
+      "snippet": "Another \"gamer\" cushion huh? I bet it's just like all the rest you might be thinking but actually, the Couchmaster CYPAD is one of my all-time favourite things.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/581712172id30366gol.webp\" alt /></p><p>Read the full article on <"
+    },
+    {
+      "title": "ARC Raiders PvE mode is out now with update 2.9",
+      "link": "https://www.gamingonlinux.com/2026/12/arc-raiders-pve-mode-is-out-now-with-update-2-9/",
+      "published": "Tue, 08 Dec 2026 11:19:39 +0000",
+      "snippet": "ARC Raiders just had another big update with version 2.9 now live - adding in the much requested PvE mode to the game.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/838923991id30365gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026"
+    },
+    {
+      "title": "Program your own mecha squad in the upcoming Ars Programmata",
+      "link": "https://www.gamingonlinux.com/2026/12/program-your-own-mecha-squad-in-the-upcoming-ars-programmata/",
+      "published": "Tue, 08 Dec 2026 10:48:39 +0000",
+      "snippet": "I love finding seriously cool looking indie games like Ars Programmata, which has you visually program your own mecha squad to fight.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1738483636id30364gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gaming"
+    },
+    {
+      "title": "After complaints about AI, the Game Director for Suzerain apologises and confirms its use",
+      "link": "https://www.gamingonlinux.com/2026/12/after-complaints-about-ai-the-game-director-for-suzerain-apologises-and-confirms-its-use/",
+      "published": "Tue, 08 Dec 2026 10:00:30 +0000",
+      "snippet": "Another one huh. Just like what happened with Crusader Kings III from Paradox, another popular game has been hit with AI slop text.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/649363438id30363gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonl"
+    },
+    {
+      "title": "UK internet users - get your ID ready for expanded age checks from May 26 2027",
+      "link": "https://www.gamingonlinux.com/2026/12/uk-internet-users-get-your-id-ready-for-expanded-age-checks-from-may-26-2027/",
+      "published": "Tue, 08 Dec 2026 09:42:31 +0000",
+      "snippet": "Here we go (again). If you use the internet in the UK, starting May 26th 2027 you'll have to show some ID to access various websites.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1246648619id30362gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gaming"
+    },
+    {
+      "title": "Valve's Steam antitrust lawsuit heads to trial on May 17, 2027",
+      "link": "https://www.gamingonlinux.com/2026/12/valves-steam-antitrust-lawsuit-heads-to-trial-on-may-17-2027/",
+      "published": "Tue, 08 Dec 2026 08:36:46 +0000",
+      "snippet": "Valve are going to have to go on the defence for this one - a date has been set for the Steam antitrust lawsuit as it heads to a Jury Trial.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/steam_plain_2025.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinu"
+    },
+    {
+      "title": "Prehistoric deeply simulated dino survival game DinoSystem adds Linux support",
+      "link": "https://www.gamingonlinux.com/2026/12/prehistoric-deeply-simulated-dino-survival-game-dinosystem-adds-linux-support/",
+      "published": "Tue, 08 Dec 2026 08:26:14 +0000",
+      "snippet": "In the mood for a new Native Linux game that does things a little differently? DinoSystem is an Early Access dino survival sim.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1839805922id30360gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinu"
+    },
+    {
+      "title": "Trouble in Paradox land as AI slop text makes its way into Crusader Kings III: Silk & Silver",
+      "link": "https://www.gamingonlinux.com/2026/12/trouble-in-paradox-land-as-ai-slop-text-makes-its-way-into-crusader-kings-iii-silk-silver/",
+      "published": "Tue, 08 Dec 2026 08:11:52 +0000",
+      "snippet": "Oh dear, Paradox Interactive are in a bit of hot water with fans not happy about Crusader Kings III: Silk & Silver and its use of AI.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/135725611id30359gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingo"
+    },
+    {
+      "title": "Marvel's Iron Man is up on Steam / Epic with a confusing AI statement",
+      "link": "https://www.gamingonlinux.com/2026/12/marvels-iron-man-is-up-on-steam-epic-with-a-confusing-ai-statement/",
+      "published": "Tue, 08 Dec 2026 08:01:56 +0000",
+      "snippet": "Marvel's Iron Man from Motive and Electronic Arts gave us its first look recently, and now store pages are up - with a confusing AI notice.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/101773552id30358gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.g"
+    },
     {
       "title": "Update your NVIDIA GPU driver, another security issue revealed for December 2026",
       "link": "https://www.gamingonlinux.com/2026/12/update-your-nvidia-gpu-driver-another-security-issue-revealed-for-december-2026/",
@@ -28,72 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/get-some-really-great-games-in-the-award-nomination-bundle-2026/",
       "published": "Mon, 07 Dec 2026 10:23:44 +0000",
       "snippet": "They may not have won the awards they wanted, but the games included in the Award Nomination Humble Bundle 2026 all look great.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1223683694id30354gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinu"
-    },
-    {
-      "title": "Here's everything from the Wholesome Snack 2026 event",
-      "link": "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event/",
-      "published": "Mon, 07 Dec 2026 09:41:41 +0000",
-      "snippet": "Wholesome Snack 2026 aired recently showing off plenty of warm and cosy casual games - here's all that was shown off during the event.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1107008049id30353gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamin"
-    },
-    {
-      "title": "Electronic Arts (EA) are exploring bringing Javelin Anticheat support to SteamOS",
-      "link": "https://www.gamingonlinux.com/2026/12/electronic-arts-ea-are-exploring-bringing-javelin-anticheat-support-to-steamos/",
-      "published": "Mon, 07 Dec 2026 08:41:26 +0000",
-      "snippet": "In a newer job listing, Electronic Arts (EA) are on the hunt for a Senior Manager for Anti-Cheat Engineering which includes work for SteamOS Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/106931350id30352gol.webp\" alt /></p><p>Read the full article on <a href=\"https"
-    },
-    {
-      "title": "Faugus Launcher brings Epic Games Store support",
-      "link": "https://www.gamingonlinux.com/2026/12/faugus-launcher-brings-epic-games-store-support/",
-      "published": "Mon, 07 Dec 2026 08:31:10 +0000",
-      "snippet": "Faugus Launcher continues speedy improvements to bring support for the Epic Games Store on Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1203751445id30351gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/faugus-launcher-"
-    },
-    {
-      "title": "D7VK v2.5 brings more improvements for classic Direct3D games on Linux",
-      "link": "https://www.gamingonlinux.com/2026/12/d7vk-v2-5-brings-more-improvements-for-classic-direct3d-games-on-linux/",
-      "published": "Mon, 07 Dec 2026 08:17:16 +0000",
-      "snippet": "D7VK for Direct3D 7, 6, 5 and 3 on Linux with Wine / Proton continues getting even better to improve retro gaming.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1059248956id30350gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12"
-    },
-    {
-      "title": "ProtonPlus v0.6.10 adds easy Steam launch options searching",
-      "link": "https://www.gamingonlinux.com/2026/12/protonplus-v0-6-10-adds-easy-steam-launch-options-searching/",
-      "published": "Mon, 07 Dec 2026 08:07:15 +0000",
-      "snippet": "ProtonPlus, the excellent tool to manage various different versions of Proton across multiple launchers has a really nice new upgrade.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/proton%20logo%20official.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonli"
-    },
-    {
-      "title": "GE-Proton 11-17 brings plenty more Wayland fixes",
-      "link": "https://www.gamingonlinux.com/2026/12/ge-proton-11-17-brings-plenty-more-wayland-fixes/",
-      "published": "Mon, 07 Dec 2026 08:01:24 +0000",
-      "snippet": "GE-Proton 11-17 has released with the usual assorted improvements for running more Windows games on Linux / SteamOS.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/ge-proton_gol2.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/ge-proton-1"
-    },
-    {
-      "title": "Heroic Games Launcher 3.0 Beta 2 is another feature-filled update",
-      "link": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-2-is-another-feature-filled-update/",
-      "published": "Sat, 05 Dec 2026 09:56:44 +0000",
-      "snippet": "Ready for some more testing? The popular store and game manager Heroic Games Launcher 3.0 has Beta 2 now available.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/2135004161id30347gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/1"
-    },
-    {
-      "title": "Epic Games Launcher Preview for Linux adds in GE-Proton 11-14",
-      "link": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-in-ge-proton-11-14/",
-      "published": "Sat, 05 Dec 2026 09:13:10 +0000",
-      "snippet": "Epic Games continue gradually improving the new Epic Games Launcher Preview for Linux, with more bug fixes and a nice version bump for GE-Proton.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/3513599id30346gol.webp\" alt /></p><p>Read the full article on <a href=\"https://w"
-    },
-    {
-      "title": "Proton Experimental brings fixes for Gray Zone Warfare, Warcraft III: Reforged and more",
-      "link": "https://www.gamingonlinux.com/2026/12/proton-experimental-brings-fixes-for-gray-zone-warfare-warcraft-iii-reforged-and-more/",
-      "published": "Sat, 05 Dec 2026 08:55:47 +0000",
-      "snippet": "For December 4th, Valve released another upgrade for Proton Experimental to bring more playable Windows games to SteamOS / Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1459568001id30345gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonli"
-    },
-    {
-      "title": "We're on the road to Wine 12.0 with a first release candidate",
-      "link": "https://www.gamingonlinux.com/2026/12/were-on-the-road-to-wine-12-0-with-a-first-release-candidate/",
-      "published": "Sat, 05 Dec 2026 08:50:14 +0000",
-      "snippet": "The Wine feature freeze has arrived, as work towards Wine 12.0 ramps up with a first release candidate available for testing.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/wine-generic.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/were-"
-    },
-    {
-      "title": "VKD3D-Proton version 3.2 out now, should enable more new games to \"just work\"",
-      "link": "https://www.gamingonlinux.com/2026/12/vkd3d-proton-version-3-2-out-now-should-enable-more-new-games-to-just-work/",
-      "published": "Fri, 04 Dec 2026 15:26:45 +0000",
-      "snippet": "VKD3D-Proton, Proton's Direct3D 12 implementation for running Windows games on SteamOS / Linux, has a fancy new release available.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/proton%20logo%20official.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux."
     }
   ]
 }
