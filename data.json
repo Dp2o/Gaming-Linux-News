@@ -2,9 +2,15 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-12-07T16:03:37.504161"
+    "updated_at": "2026-12-08T05:02:01.358369"
   },
   "data": [
+    {
+      "title": "Update your NVIDIA GPU driver, another security issue revealed for December 2026",
+      "link": "https://www.gamingonlinux.com/2026/12/update-your-nvidia-gpu-driver-another-security-issue-revealed-for-december-2026/",
+      "published": "Mon, 07 Dec 2026 17:42:15 +0000",
+      "snippet": "As I suspected with recent updates to the NVIDIA driver, today they've revealed another security issue in the Linux GPU driver.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/nvidia-logo.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/upda"
+    },
     {
       "title": "KILLDOZER SIMULATOR, a crazy destruction roguelite - review",
       "link": "https://www.gamingonlinux.com/2026/12/killdozer-simulator-a-crazy-destruction-roguelite-review/",
@@ -88,12 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/vkd3d-proton-version-3-2-out-now-should-enable-more-new-games-to-just-work/",
       "published": "Fri, 04 Dec 2026 15:26:45 +0000",
       "snippet": "VKD3D-Proton, Proton's Direct3D 12 implementation for running Windows games on SteamOS / Linux, has a fancy new release available.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/proton%20logo%20official.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux."
-    },
-    {
-      "title": "Here's what was announced during Devolver Direct 2026",
-      "link": "https://www.gamingonlinux.com/2026/12/heres-what-was-announced-during-devolver-direct-2026/",
-      "published": "Fri, 04 Dec 2026 10:44:37 +0000",
-      "snippet": "Devolver Digital went all Charlie and the Chocolate Factory on us for their December 3rd, 2026 Devolver Direct.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/devolver-digital-2026-logo_gol2_677b1008.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.co"
     }
   ]
 }
