@@ -2,9 +2,27 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-12-12T04:12:42.745151"
+    "updated_at": "2026-12-12T19:44:41.987983"
   },
   "data": [
+    {
+      "title": "Heroic Games Launcher 3.0 Beta 3 adds Humble Bundle support, plus improvements for itch.io and Epic Games",
+      "link": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-3-adds-humble-bundle-support-plus-improvements-for-itch-io-and-epic-games/",
+      "published": "Sat, 12 Dec 2026 14:31:07 +0000",
+      "snippet": "Heroic Games Launcher 3.0 Beta 3 should be the last testing release before 3.0 is ready for everyone, so time to give it a good test.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/22142117id30402gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingon"
+    },
+    {
+      "title": "GE-Proton 11-18 brings improvements for Controllers, Wayland, Video Playback",
+      "link": "https://www.gamingonlinux.com/2026/12/ge-proton-11-18-brings-improvements-for-controllers-wayland-video-playback/",
+      "published": "Sat, 12 Dec 2026 14:16:35 +0000",
+      "snippet": "GE-Proton 11-18 is out now as the latest community-maintained compatibility layer to run even more Windows games on SteamOS / Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/ge-proton_gol2.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/202"
+    },
+    {
+      "title": "Proton Experimental updated with fixes for Attack on Titan 3, Hogwarts Legacy and others",
+      "link": "https://www.gamingonlinux.com/2026/12/proton-experimental-updated-with-fixes-for-attack-on-titan-3-hogwarts-legacy-and-others/",
+      "published": "Sat, 12 Dec 2026 14:11:09 +0000",
+      "snippet": "A small and sweet update for Proton Experimental from December 11th, bringing a few more fixes for specific Windows games to run on Linux / SteamOS.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1009161854id30400gol.webp\" alt /></p><p>Read the full article on <a href=\"htt"
+    },
     {
       "title": "Hollow Knight: Silksong - Sea of Sorrow is out now",
       "link": "https://www.gamingonlinux.com/2026/12/hollow-knight-silksong-sea-of-sorrow-is-out-now/",
@@ -76,24 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/highlights-from-the-women-led-games-showcase-the-game-awards-edition-2026/",
       "published": "Thu, 10 Dec 2026 11:18:43 +0000",
       "snippet": "It's the season of showcases so another to go over! The Women-Led Games Showcase: The Game Awards Edition 2026 aired overnight.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1897234319id30388gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinu"
-    },
-    {
-      "title": "NVIDIA Reflex 2 released with THE FINALS as the first supported game",
-      "link": "https://www.gamingonlinux.com/2026/12/nvidia-reflex-2-released-with-the-finals-as-the-first-supported-game/",
-      "published": "Thu, 10 Dec 2026 10:48:01 +0000",
-      "snippet": "NVIDIA today released NVIDIA Reflex 2, their new next-generation tech for reducing latency in video games.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1972735031id30387gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/nvidia-"
-    },
-    {
-      "title": "Toxic Frontier has a must-try demo where you clean up the world",
-      "link": "https://www.gamingonlinux.com/2026/12/toxic-frontier-has-a-must-try-demo-where-you-clean-up-the-world/",
-      "published": "Thu, 10 Dec 2026 10:40:06 +0000",
-      "snippet": "Toxic Frontier mixes the game-breaking synergies and moreish lure of a roguelike deckbuilder with the challenge of city-building.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1862544277id30386gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonli"
-    },
-    {
-      "title": "RollerCoaster Tycoon Wonderworks arrives January 21, 2027",
-      "link": "https://www.gamingonlinux.com/2026/12/rollercoaster-tycoon-wonderworks-arrives-january-21-2027/",
-      "published": "Thu, 10 Dec 2026 09:11:47 +0000",
-      "snippet": "RollerCoaster Tycoon Wonderworks is the next instalment in the popular theme park building sim, set to hit Early Access on January 21st, 2027.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/384747395id30385gol.webp\" alt /></p><p>Read the full article on <a href=\"https://ww"
     }
   ]
 }
