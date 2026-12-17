@@ -2,9 +2,39 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-12-17T09:52:09.975302"
+    "updated_at": "2026-12-17T16:19:08.252488"
   },
   "data": [
+    {
+      "title": "The GOG Preservation Program expands with lots of classics like Krush Kill 'N Destroy Xtreme",
+      "link": "https://www.gamingonlinux.com/2026/12/the-gog-preservation-program-expands-with-lots-of-classics-like-krush-kill-n-destroy-xtreme/",
+      "published": "Thu, 17 Dec 2026 15:34:40 +0000",
+      "snippet": "The GOG Preservation Program has been expanded with 20+ more games, keeping them easily accessible and updated to keep working.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/2070787224id30446gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinu"
+    },
+    {
+      "title": "Upgrading the Steam Machine to 2TB - surgery completed",
+      "link": "https://www.gamingonlinux.com/2026/12/upgrading-the-steam-machine-to-2tb-surgery-completed/",
+      "published": "Thu, 17 Dec 2026 15:23:46 +0000",
+      "snippet": "I got a bit annoyed with only having 512GB on my Steam Machine, so I decided to see how difficult it would be to bump it up to 2TB.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1420751975id30445gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingon"
+    },
+    {
+      "title": "Glory On Pluto is pure incremental space chaos with a new must-try demo and release date",
+      "link": "https://www.gamingonlinux.com/2026/12/glory-on-pluto-is-pure-incremental-space-chaos-with-a-new-must-try-demo-and-release-date/",
+      "published": "Thu, 17 Dec 2026 10:53:50 +0000",
+      "snippet": "One of my absolute favourite demos from the last year - Glory On Pluto has been overhauled with a new interface and lots of new content.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1158453219id30444gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gam"
+    },
+    {
+      "title": "Try the first demo for Neon Quarry, a 3D block breaker incremental game",
+      "link": "https://www.gamingonlinux.com/2026/12/try-the-first-demo-for-neon-quarry-a-3d-block-breaker-incremental-game/",
+      "published": "Thu, 17 Dec 2026 10:17:16 +0000",
+      "snippet": "Starring Dave Jones (Halsin, Baldur's Gate 3) as a Stanley Parable style narrator, the 3D block breaker incremental game Neon Quarry gets a demo.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/241347752id30443gol.webp\" alt /></p><p>Read the full article on <a href=\"https:/"
+    },
+    {
+      "title": "Squadron 42 gets a new trailer and June 2027 release date",
+      "link": "https://www.gamingonlinux.com/2026/12/squadron-42-gets-a-new-trailer-and-june-2027-release-date/",
+      "published": "Thu, 17 Dec 2026 09:53:23 +0000",
+      "snippet": "Squadron 42 is an upcoming space action-adventure from Roberts Space Industries / Cloud Imperium Games and it finally has a release date.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/314145611id30442gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gam"
+    },
     {
       "title": "Steam Client Update improves Offline Mode, Steam Input, Big Picture Mode and lots of bug fixes",
       "link": "https://www.gamingonlinux.com/2026/12/steam-client-update-improves-offline-mode-steam-input-big-picture-mode-and-lots-of-bug-fixes/",
@@ -64,36 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/splitgate-and-empulse-developer-1047-games-put-up-a-postmortem-detailing-future-plans/",
       "published": "Wed, 16 Dec 2026 10:05:48 +0000",
       "snippet": "1047 games aren't yet throwing in the towel, with a new postmortem blog post detailing what happened and their future plans for all their games.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1492674296id30432gol.webp\" alt /></p><p>Read the full article on <a href=\"https:/"
-    },
-    {
-      "title": "Here's some of the most highly rated Native Linux releases of 2026",
-      "link": "https://www.gamingonlinux.com/2026/12/heres-some-of-the-most-highly-rated-native-linux-games-released-in-2026/",
-      "published": "Wed, 16 Dec 2026 09:42:26 +0000",
-      "snippet": "We're getting close to the end of 2026 now, so here's a run-down of some of the most highly rated games released with Native Linux support during 2026.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/85781235id30429gol.webp\" alt /></p><p>Read the full article on <a href=\"ht"
-    },
-    {
-      "title": "Faugus Launcher 2.6.5 brings full GOG support",
-      "link": "https://www.gamingonlinux.com/2026/12/faugus-launcher-2-6-5-brings-full-gog-support/",
-      "published": "Wed, 16 Dec 2026 09:31:40 +0000",
-      "snippet": "The popular minimalist Faugus Launcher version 2.6.5 is out now, further enhancing the stores it supports - now with GOG!<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/379294213id30431gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2"
-    },
-    {
-      "title": "Dungeon Myths: The Sewers of Stonehaven is an upcoming Amiga game ported to PC",
-      "link": "https://www.gamingonlinux.com/2026/12/dungeon-myths-the-sewers-of-stonehaven-is-an-upcoming-amiga-game-ported-to-pc/",
-      "published": "Wed, 16 Dec 2026 09:22:18 +0000",
-      "snippet": "Now this is retro! A modern retro game built for the Commodore Amiga ported to PC with an upcoming Steam release. Fully hand-made too like the classics.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/335897339id30430gol.webp\" alt /></p><p>Read the full article on <a href=\""
-    },
-    {
-      "title": "Mixing Total War and Warcraft III, RTS fans should keep a close eye on GUNKI",
-      "link": "https://www.gamingonlinux.com/2026/12/mixing-total-war-and-warcraft-iii-rts-fans-should-keep-a-close-eye-on-gunki/",
-      "published": "Wed, 16 Dec 2026 08:38:08 +0000",
-      "snippet": "Lead a samurai clan of the living forest, a steam-machine empire or an army of the risen dead in GUNKI.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/641139194id30428gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/mixing-tota"
-    },
-    {
-      "title": "Runescape for Linux gets an official Beta",
-      "link": "https://www.gamingonlinux.com/2026/12/runescape-for-linux-gets-an-official-beta/",
-      "published": "Wed, 16 Dec 2026 08:23:28 +0000",
-      "snippet": "After previously releasing their new Launcher Beta for Linux with Old School Runescape, we now also have support for the current modern Runescape too!<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1166352272id30427gol.webp\" alt /></p><p>Read the full article on <a href=\"h"
     }
   ]
 }
