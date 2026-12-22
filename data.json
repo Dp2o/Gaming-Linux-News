@@ -2,9 +2,33 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-12-22T10:49:48.111442"
+    "updated_at": "2026-12-22T17:52:22.377239"
   },
   "data": [
+    {
+      "title": "Merry Christmas, Happy Holidays and Happy New Year from GamingOnLinux",
+      "link": "https://www.gamingonlinux.com/2026/12/merry-christmas-happy-holidays-and-happy-new-year-from-gamingonlinux/",
+      "published": "Tue, 22 Dec 2026 12:53:23 +0000",
+      "snippet": "It's that time of year - GamingOnLinux is winding down for a holiday break, and what a year it has been. One of the wildest on record.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/2134209143id30328gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamin"
+    },
+    {
+      "title": "Lossless Scaling frame generation 4.0 arrives on Linux with a big upgrade to lsfg-vk",
+      "link": "https://www.gamingonlinux.com/2026/12/lossless-scaling-frame-generation-4-0-arrives-on-linux-with-a-big-upgrade-to-lsfg-vk/",
+      "published": "Tue, 22 Dec 2026 12:07:48 +0000",
+      "snippet": "The popular Lossless Scaling Windows app recently had a big 4.0 release, and the lsfg-vk project just got upgraded to bring the upgrades to Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/119426533id30475gol.webp\" alt /></p><p>Read the full article on <a href=\"https:"
+    },
+    {
+      "title": "Impressive automation game Sandustry adds an experimental lighting engine",
+      "link": "https://www.gamingonlinux.com/2026/12/impressive-automation-game-sandustry-adds-an-experimental-lighting-engine/",
+      "published": "Tue, 22 Dec 2026 11:13:36 +0000",
+      "snippet": "Sandustry now looks much more impressive, with the addition of an experimental lighting engine.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/875883998id30474gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/impressive-automati"
+    },
+    {
+      "title": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update",
+      "link": "https://www.gamingonlinux.com/2026/12/dwproton-11-0-20-released-to-fix-wuthering-waves-after-the-4-0-update/",
+      "published": "Tue, 22 Dec 2026 10:42:54 +0000",
+      "snippet": "Wuthering Waves just had a big 4.0 update, which seems to be causing some issues on SteamOS / Linux, with a new dwproton release to fix it.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1026452345id30473gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www."
+    },
     {
       "title": "Escape a dystopian mecha-city in the tactical roguelite Dog in the Machine",
       "link": "https://www.gamingonlinux.com/2026/12/escape-a-dystopian-mecha-city-in-the-tactical-roguelite-dog-in-the-machine/",
@@ -70,30 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/openttd-open-transport-tycoon-deluxe-version-16-0-out-now-with-more-goodies/",
       "published": "Mon, 21 Dec 2026 08:43:16 +0000",
       "snippet": "Based on Transport Tycoon Deluxe, the excellent free and open source OpenTTD version 16.0 is out now with a whole lot of new goodies to play with.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1336795595id30462gol.webp\" alt /></p><p>Read the full article on <a href=\"https"
-    },
-    {
-      "title": "Classic free and open source Worms clone Hedgewars 1.1.0 brings major new features",
-      "link": "https://www.gamingonlinux.com/2026/12/classic-free-and-open-source-worms-clone-hedgewars-1-1-0-brings-major-new-features/",
-      "published": "Mon, 21 Dec 2026 08:33:02 +0000",
-      "snippet": "Hedgewars, what an absolute classic. Starting off as a clone of Worms, it's grown into one of the best retro free and open source games.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/682741928id30461gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gami"
-    },
-    {
-      "title": "Fans of arcade racers should keep NO PLATES on their radar",
-      "link": "https://www.gamingonlinux.com/2026/12/fans-of-arcade-racers-should-keep-no-plates-on-their-radar/",
-      "published": "Mon, 21 Dec 2026 08:23:40 +0000",
-      "snippet": "It took the developer a long time to make, but it looks like it was worth it as NO PLATES looks fantastic for fans of arcade racers.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/51172224id30460gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonl"
-    },
-    {
-      "title": "Return of Reckoning, a third-party Warhammer Online: Age of Reckoning client adds 64-bit Linux support",
-      "link": "https://www.gamingonlinux.com/2026/12/return-of-reckoning-a-third-party-warhammer-online-age-of-reckoning-client-adds-64-bit-linux-support/",
-      "published": "Mon, 21 Dec 2026 08:14:48 +0000",
-      "snippet": "While it's not official, Return of Reckoning for Warhammer Online: Age of Reckoning has been going strong for years now and just got a major upgrade.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/2084378890id30459gol.webp\" alt /></p><p>Read the full article on <a href=\"ht"
-    },
-    {
-      "title": "Game store itch.io revealed a security incident",
-      "link": "https://www.gamingonlinux.com/2026/12/game-store-itch-io-revealed-a-security-incident/",
-      "published": "Mon, 21 Dec 2026 08:05:46 +0000",
-      "snippet": "Tis the season to get hacked? The indie store itch.io recently revealed a security incident.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/itch-logo.jpg\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/game-store-itch-io-revealed-a-security-in"
     }
   ]
 }
