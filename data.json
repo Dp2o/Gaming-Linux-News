@@ -2,9 +2,15 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-12-23T03:08:46.951398"
+    "updated_at": "2026-12-23T10:01:30.408034"
   },
   "data": [
+    {
+      "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
+      "link": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more/",
+      "published": "Wed, 23 Dec 2026 09:17:57 +0000",
+      "snippet": "A small holiday treat from Valve here with a fresh build of Proton Experimental to play with.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1459049255id30476gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/proton-experimental-"
+    },
     {
       "title": "Merry Christmas, Happy Holidays and Happy New Year from GamingOnLinux",
       "link": "https://www.gamingonlinux.com/2026/12/merry-christmas-happy-holidays-and-happy-new-year-from-gamingonlinux/",
@@ -88,12 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/marvels-midnight-suns-and-star-wars-squadrons-had-denuvo-removed/",
       "published": "Mon, 21 Dec 2026 08:57:13 +0000",
       "snippet": "If you stay away from games with Denuvo, you have two new choices to grab with Marvel's Midnight Suns and STAR WARS: Squadrons.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/226212134id30463gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux"
-    },
-    {
-      "title": "OpenTTD (Open Transport Tycoon Deluxe) version 16.0 out now with more goodies",
-      "link": "https://www.gamingonlinux.com/2026/12/openttd-open-transport-tycoon-deluxe-version-16-0-out-now-with-more-goodies/",
-      "published": "Mon, 21 Dec 2026 08:43:16 +0000",
-      "snippet": "Based on Transport Tycoon Deluxe, the excellent free and open source OpenTTD version 16.0 is out now with a whole lot of new goodies to play with.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1336795595id30462gol.webp\" alt /></p><p>Read the full article on <a href=\"https"
     }
   ]
 }
