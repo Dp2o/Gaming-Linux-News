@@ -2,9 +2,69 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-12-29T09:12:56.805211"
+    "updated_at": "2026-12-29T17:20:44.646292"
   },
   "data": [
+    {
+      "title": "Ludusavi can now automatically back up your saves when you quit a game, plus better Wine support",
+      "link": "https://www.gamingonlinux.com/2026/12/ludusavi-can-now-automatically-back-up-your-saves-when-you-quit-a-game-plus-better-wine-support/",
+      "published": "Tue, 29 Dec 2026 13:19:02 +0000",
+      "snippet": "Ludusavi is a free and open source backup tool for PC game saves, and with the latest main release it's now quite a lot smarter and even more useful.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1938280878id30486gol.webp\" alt /></p><p>Read the full article on <a href=\"ht"
+    },
+    {
+      "title": "Torpedia is a new submarine colony management game from RocketWerkz",
+      "link": "https://www.gamingonlinux.com/2026/12/torpedia-is-a-new-submarine-colony-management-game-from-rocketwerkz/",
+      "published": "Tue, 29 Dec 2026 12:52:22 +0000",
+      "snippet": "RocketWerkz are making some pretty interesting stuff including GRUNTZ, Kitten Space Agency and now Torpedia being the latest.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1744074361id30485gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux."
+    },
+    {
+      "title": "Grow and automate a farm in the upcoming incremental The Farm Must Grow",
+      "link": "https://www.gamingonlinux.com/2026/12/grow-and-automate-a-farm-in-the-upcoming-incremental-the-farm-must-grow/",
+      "published": "Tue, 29 Dec 2026 12:40:26 +0000",
+      "snippet": "The developer said to think of The Farm Must Grow a bit like Factorio meets Cookie Clicker, and they have sold me on it already.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/119558408id30484gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinu"
+    },
+    {
+      "title": "JSAUX revealed the Steam Machine Chargeplate",
+      "link": "https://www.gamingonlinux.com/2026/12/jsaux-revealed-the-steam-machine-chargeplate/",
+      "published": "Tue, 29 Dec 2026 10:32:10 +0000",
+      "snippet": "Based on a design from the community (with full approval) JSAUX recently revealed the upcoming Steam Machine Chargeplate.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/74168615id30483gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/20"
+    },
+    {
+      "title": "PESTBOUND looks like Project Zomboid with a destructible voxel world",
+      "link": "https://www.gamingonlinux.com/2026/12/pestbound-looks-like-project-zomboid-with-a-destructible-voxel-world/",
+      "published": "Tue, 29 Dec 2026 09:54:05 +0000",
+      "snippet": "PESTBOUND seems like one to watch for fans of survival games like Project Zomboid, with a voxel-based destructible world I'm super keen for this one.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/48464605id30482gol.webp\" alt /></p><p>Read the full article on <a href=\"http"
+    },
+    {
+      "title": "OpenMW 0.52.0 lets Morrowind modders create new skills, weather and schools of magic",
+      "link": "https://www.gamingonlinux.com/2026/12/openmw-0-52-0-lets-morrowind-modders-create-new-skills-weather-and-schools-of-magic/",
+      "published": "Tue, 29 Dec 2026 09:44:54 +0000",
+      "snippet": "OpenMW 0.52.0 is out now for the incredible open source Morrowind game engine remake, bringing even more advanced modding features.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/795405831id30481gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonl"
+    },
+    {
+      "title": "Brotato workshop gets disabled due to the rise of malicious mods",
+      "link": "https://www.gamingonlinux.com/2026/12/brotato-workshop-gets-disabled-due-to-the-rise-of-malicious-mods/",
+      "published": "Tue, 29 Dec 2026 09:34:52 +0000",
+      "snippet": "Oh dear, modding games is getting increasingly risky due to people adding malicious code - with the Brotato developers suspending Steam Workshop for now.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1762714634id30480gol.webp\" alt /></p><p>Read the full article on <a href"
+    },
+    {
+      "title": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
+      "link": "https://www.gamingonlinux.com/2026/12/ge-proton-11-20-brings-improvements-for-classic-blizzard-games-plus-fixes-for-wayland-and-x11/",
+      "published": "Tue, 29 Dec 2026 09:26:04 +0000",
+      "snippet": "GE-Proton 11-20 released during my holiday break bringing another big set of upgrades for running more Windows games on Linux / SteamOS.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/ge-proton_gol2.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com"
+    },
+    {
+      "title": "Linux on the PlayStation 5 gets a big firmware support boost with PS5 Linux Loader 2.6",
+      "link": "https://www.gamingonlinux.com/2026/12/linux-on-the-playstation-5-gets-a-big-firmware-support-boost-with-ps5-linux-loader-2-6/",
+      "published": "Tue, 29 Dec 2026 09:16:33 +0000",
+      "snippet": "Linux on the PlayStation 5 has evolved with the ps5-linux project releasing version 2.6 bringing much enhanced support for different firmware versions.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/286690971id30478gol.webp\" alt /></p><p>Read the full article on <a href=\"h"
+    },
+    {
+      "title": "Open source Infinity Engine remake GemRB 0.9.6 brings faster, smarter pathfinding",
+      "link": "https://www.gamingonlinux.com/2026/12/open-source-infinity-engine-remake-gemrb-0-9-6-brings-faster-smarter-pathfinding/",
+      "published": "Tue, 29 Dec 2026 09:08:59 +0000",
+      "snippet": "GemRB 0.9.6 has released for the Infinity Engine remake to run classic RPGs like Baldur's Gate, Planescape: Torment and more.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/462693874id30477gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.c"
+    },
     {
       "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
       "link": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more/",
@@ -34,66 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/dwproton-11-0-20-released-to-fix-wuthering-waves-after-the-4-0-update/",
       "published": "Tue, 22 Dec 2026 10:42:54 +0000",
       "snippet": "Wuthering Waves just had a big 4.0 update, which seems to be causing some issues on SteamOS / Linux, with a new dwproton release to fix it.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1026452345id30473gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www."
-    },
-    {
-      "title": "Escape a dystopian mecha-city in the tactical roguelite Dog in the Machine",
-      "link": "https://www.gamingonlinux.com/2026/12/escape-a-dystopian-mecha-city-in-the-tactical-roguelite-dog-in-the-machine/",
-      "published": "Tue, 22 Dec 2026 10:11:06 +0000",
-      "snippet": "Studio Chahut recently upgraded their game Dog in the Machine to be Steam Deck Verified, along with bringing Native Linux and controller support.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1493941066id30472gol.webp\" alt /></p><p>Read the full article on <a href=\"https:"
-    },
-    {
-      "title": "The wonderful tycoon building sim Car Park Capital gets Steam Workshop support",
-      "link": "https://www.gamingonlinux.com/2026/12/the-wonderful-tycoon-building-sim-car-park-capital-gets-steam-workshop-support/",
-      "published": "Tue, 22 Dec 2026 09:53:34 +0000",
-      "snippet": "Car Park Capital is a satirical take on building sims, with you covering the world in grey to make a tidy profit - and now with Steam Workshop support.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/424000657id30471gol.webp\" alt /></p><p>Read the full article on <a href=\"h"
-    },
-    {
-      "title": "Devolver Digital to publish medieval zombie survival sim God Save Birmingham",
-      "link": "https://www.gamingonlinux.com/2026/12/devolver-digital-to-publish-medieval-zombie-survival-sim-god-save-birmingham/",
-      "published": "Tue, 22 Dec 2026 09:23:41 +0000",
-      "snippet": "God Save Birmingham is a very intriguing upcoming open world medieval zombie survival sim, that now has the backing of Devolver Digital.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1236250034id30470gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gam"
-    },
-    {
-      "title": "Mesa 26.3.3 Linux graphics drivers out now as \"possibly the largest Mesa stable release ever\"",
-      "link": "https://www.gamingonlinux.com/2026/12/mesa-26-3-3-linux-graphics-drivers-out-now-as-possibly-the-largest-mesa-stable-release-ever/",
-      "published": "Tue, 22 Dec 2026 08:52:52 +0000",
-      "snippet": "A pretty big stable upgrade is here with Mesa 26.3.3, bringing lots of bug fixes just ahead of the holidays for Linux graphics drivers.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/535836582id30469gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamin"
-    },
-    {
-      "title": "SteamOS 3.9.10 and SteamOS 3.10.3 Beta released with major upgrades",
-      "link": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-and-steamos-3-10-3-beta-released-with-major-upgrades/",
-      "published": "Tue, 22 Dec 2026 08:42:15 +0000",
-      "snippet": "Valve just released SteamOS 3.9.10 as a Stable update, along with bringing SteamOS 3.10.3 Beta to be ready for some more testing.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1137998735id30468gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonli"
-    },
-    {
-      "title": "Save on VR titles for your Steam Frame with this new Fanatical bundle",
-      "link": "https://www.gamingonlinux.com/2026/12/save-on-vr-titles-for-your-steam-frame-with-this-new-fanatical-bundle/",
-      "published": "Mon, 21 Dec 2026 15:07:03 +0000",
-      "snippet": "Another nice selection here for you in the Fanatical Bundle your own VR Unleashed Bundle. Could be a good one for the Steam Frame.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/839474361id30467gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonli"
-    },
-    {
-      "title": "First-person mystery adventure Dimhaven - The Lost Source gets a free Extended Edition",
-      "link": "https://www.gamingonlinux.com/2026/12/first-person-mystery-adventure-dimhaven-the-lost-source-gets-a-free-extended-edition/",
-      "published": "Mon, 21 Dec 2026 11:03:07 +0000",
-      "snippet": "Coming from the team that made Quern, Dimhaven - The Lost Source is a first-person mystery adventure that's now bigger and better.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1846871801id30466gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonl"
-    },
-    {
-      "title": "Post-apocalyptic action-survival game Scavland drops Unity and comes to Linux",
-      "link": "https://www.gamingonlinux.com/2026/12/post-apocalyptic-action-survival-game-scavland-drops-unity-and-comes-to-linux/",
-      "published": "Mon, 21 Dec 2026 10:32:21 +0000",
-      "snippet": "Another game has left Unity behind. Scavland is a interesting looking post-apocalyptic Soviet world where you can survive alone or with friends.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1895893563id30465gol.webp\" alt /></p><p>Read the full article on <a href=\"https:/"
-    },
-    {
-      "title": "Linux kernel 7.4 is out now with AMD HDMI 2.1 enabled by default and more gaming handheld improvements",
-      "link": "https://www.gamingonlinux.com/2026/12/linux-kernel-7-4-is-out-now-with-amd-hdmi-2-1-enabled-by-default-and-more-gaming-handheld-improvements/",
-      "published": "Mon, 21 Dec 2026 09:25:21 +0000",
-      "snippet": "Linux kernel 7.4 is officially out now, and with it - thousands of improvements, many gamers will love to see too.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1489860002id30464gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12"
-    },
-    {
-      "title": "Marvel's Midnight Suns and STAR WARS: Squadrons had Denuvo removed",
-      "link": "https://www.gamingonlinux.com/2026/12/marvels-midnight-suns-and-star-wars-squadrons-had-denuvo-removed/",
-      "published": "Mon, 21 Dec 2026 08:57:13 +0000",
-      "snippet": "If you stay away from games with Denuvo, you have two new choices to grab with Marvel's Midnight Suns and STAR WARS: Squadrons.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/226212134id30463gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux"
     }
   ]
 }
