@@ -2,9 +2,21 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-12-30T03:16:54.326330"
+    "updated_at": "2026-12-30T11:06:40.939213"
   },
   "data": [
+    {
+      "title": "Peel apart the entire planet in the upcoming co-op incremental Peel the Earth",
+      "link": "https://www.gamingonlinux.com/2026/12/peel-apart-the-entire-planet-in-the-upcoming-co-op-incremental-peel-the-earth/",
+      "published": "Wed, 30 Dec 2026 10:52:31 +0000",
+      "snippet": "Peel the Earth is an amusing sounding co-op incremental game, where you're tasked with stripping away the land from the entire planet.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1461390742id30488gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamin"
+    },
+    {
+      "title": "The Rebels is a free pocket-sized colony builder about the American Revolutionary War",
+      "link": "https://www.gamingonlinux.com/2026/12/the-rebels-is-a-free-pocket-sized-colony-builder-about-the-american-revolutionary-war/",
+      "published": "Wed, 30 Dec 2026 10:31:12 +0000",
+      "snippet": "Made originally for the Godot Wild Jam #100, The Rebels looks like a great addition to your library if you like strategy colony sims and it's free.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/432510185id30487gol.webp\" alt /></p><p>Read the full article on <a href=\"https"
+    },
     {
       "title": "Ludusavi can now automatically back up your saves when you quit a game, plus better Wine support",
       "link": "https://www.gamingonlinux.com/2026/12/ludusavi-can-now-automatically-back-up-your-saves-when-you-quit-a-game-plus-better-wine-support/",
@@ -82,18 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/lossless-scaling-frame-generation-4-0-arrives-on-linux-with-a-big-upgrade-to-lsfg-vk/",
       "published": "Tue, 22 Dec 2026 12:07:48 +0000",
       "snippet": "The popular Lossless Scaling Windows app recently had a big 4.0 release, and the lsfg-vk project just got upgraded to bring the upgrades to Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/119426533id30475gol.webp\" alt /></p><p>Read the full article on <a href=\"https:"
-    },
-    {
-      "title": "Impressive automation game Sandustry adds an experimental lighting engine",
-      "link": "https://www.gamingonlinux.com/2026/12/impressive-automation-game-sandustry-adds-an-experimental-lighting-engine/",
-      "published": "Tue, 22 Dec 2026 11:13:36 +0000",
-      "snippet": "Sandustry now looks much more impressive, with the addition of an experimental lighting engine.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/875883998id30474gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/impressive-automati"
-    },
-    {
-      "title": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update",
-      "link": "https://www.gamingonlinux.com/2026/12/dwproton-11-0-20-released-to-fix-wuthering-waves-after-the-4-0-update/",
-      "published": "Tue, 22 Dec 2026 10:42:54 +0000",
-      "snippet": "Wuthering Waves just had a big 4.0 update, which seems to be causing some issues on SteamOS / Linux, with a new dwproton release to fix it.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1026452345id30473gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www."
     }
   ]
 }
