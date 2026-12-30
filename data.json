@@ -2,9 +2,45 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2026-12-30T11:06:40.939213"
+    "updated_at": "2026-12-30T18:27:22.619306"
   },
   "data": [
+    {
+      "title": "Here's the most played SteamVR games of 2026",
+      "link": "https://www.gamingonlinux.com/2026/12/heres-the-most-played-steamvr-games-of-2026/",
+      "published": "Wed, 30 Dec 2026 17:31:01 +0000",
+      "snippet": "With Valve's Best of 2026 page up (but not all of it finalised yet), we can see what was popular for VR gamers on Steam.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1430750568id30494gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2"
+    },
+    {
+      "title": "SteamVR Base Stations will live on thanks to Bigscreen",
+      "link": "https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen/",
+      "published": "Wed, 30 Dec 2026 16:17:13 +0000",
+      "snippet": "With Valve and others moving away from Base Stations for VR tracking, replacements were going to get difficult - but Bigscreen announced they will sell them.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/2089873568id30493gol.webp\" alt /></p><p>Read the full article on <a "
+    },
+    {
+      "title": "Thick As Thieves from OtherSide Entertainment goes open source",
+      "link": "https://www.gamingonlinux.com/2026/12/thick-as-thieves-from-otherside-entertainment-goes-open-source/",
+      "published": "Wed, 30 Dec 2026 16:06:10 +0000",
+      "snippet": "OtherSide Entertainment have release the source code for Thick As Thieves, a stealth-action heist game made in Unreal Engine.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/192006400id30492gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.c"
+    },
+    {
+      "title": "Electronic Arts and Sony both now use user data to help train AI",
+      "link": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai/",
+      "published": "Wed, 30 Dec 2026 15:39:54 +0000",
+      "snippet": "For those of you who care about how companies are using your data, you may want to know about what Sony and Electronic Arts are up to with AI.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/629711050id30491gol.webp\" alt /></p><p>Read the full article on <a href=\"https://ww"
+    },
+    {
+      "title": "Here's the most played games on Steam Deck for all of 2026",
+      "link": "https://www.gamingonlinux.com/2026/12/heres-the-most-played-games-on-steam-deck-for-2026/",
+      "published": "Wed, 30 Dec 2026 11:37:36 +0000",
+      "snippet": "2026 is about to come to an end, so here's a look over what games have been the most popular for gamers on the Steam Deck.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/726907906id30490gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/"
+    },
+    {
+      "title": "Stonegate is an immersive, first-person sword-and-sorcery RPG in the spirit of the early 2000s classics",
+      "link": "https://www.gamingonlinux.com/2026/12/stonegate-is-an-immersive-first-person-sword-and-sorcery-rpg-in-the-spirit-of-the-early-2000s-classics/",
+      "published": "Wed, 30 Dec 2026 11:00:12 +0000",
+      "snippet": "Missing chickens, rising undead and some good old-fashioned dungeon crawling. Stonegate looks like a lovely throwback to early 2000s RPGs.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/718689310id30489gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.ga"
+    },
     {
       "title": "Peel apart the entire planet in the upcoming co-op incremental Peel the Earth",
       "link": "https://www.gamingonlinux.com/2026/12/peel-apart-the-entire-planet-in-the-upcoming-co-op-incremental-peel-the-earth/",
@@ -58,42 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/brotato-workshop-gets-disabled-due-to-the-rise-of-malicious-mods/",
       "published": "Tue, 29 Dec 2026 09:34:52 +0000",
       "snippet": "Oh dear, modding games is getting increasingly risky due to people adding malicious code - with the Brotato developers suspending Steam Workshop for now.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1762714634id30480gol.webp\" alt /></p><p>Read the full article on <a href"
-    },
-    {
-      "title": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
-      "link": "https://www.gamingonlinux.com/2026/12/ge-proton-11-20-brings-improvements-for-classic-blizzard-games-plus-fixes-for-wayland-and-x11/",
-      "published": "Tue, 29 Dec 2026 09:26:04 +0000",
-      "snippet": "GE-Proton 11-20 released during my holiday break bringing another big set of upgrades for running more Windows games on Linux / SteamOS.<p><img src=\"https://www.gamingonlinux.com/uploads/tagline_gallery/ge-proton_gol2.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com"
-    },
-    {
-      "title": "Linux on the PlayStation 5 gets a big firmware support boost with PS5 Linux Loader 2.6",
-      "link": "https://www.gamingonlinux.com/2026/12/linux-on-the-playstation-5-gets-a-big-firmware-support-boost-with-ps5-linux-loader-2-6/",
-      "published": "Tue, 29 Dec 2026 09:16:33 +0000",
-      "snippet": "Linux on the PlayStation 5 has evolved with the ps5-linux project releasing version 2.6 bringing much enhanced support for different firmware versions.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/286690971id30478gol.webp\" alt /></p><p>Read the full article on <a href=\"h"
-    },
-    {
-      "title": "Open source Infinity Engine remake GemRB 0.9.6 brings faster, smarter pathfinding",
-      "link": "https://www.gamingonlinux.com/2026/12/open-source-infinity-engine-remake-gemrb-0-9-6-brings-faster-smarter-pathfinding/",
-      "published": "Tue, 29 Dec 2026 09:08:59 +0000",
-      "snippet": "GemRB 0.9.6 has released for the Infinity Engine remake to run classic RPGs like Baldur's Gate, Planescape: Torment and more.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/462693874id30477gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.c"
-    },
-    {
-      "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
-      "link": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more/",
-      "published": "Wed, 23 Dec 2026 09:17:57 +0000",
-      "snippet": "A small holiday treat from Valve here with a fresh build of Proton Experimental to play with.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1459049255id30476gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamingonlinux.com/2026/12/proton-experimental-"
-    },
-    {
-      "title": "Merry Christmas, Happy Holidays and Happy New Year from GamingOnLinux",
-      "link": "https://www.gamingonlinux.com/2026/12/merry-christmas-happy-holidays-and-happy-new-year-from-gamingonlinux/",
-      "published": "Tue, 22 Dec 2026 12:53:23 +0000",
-      "snippet": "It's that time of year - GamingOnLinux is winding down for a holiday break, and what a year it has been. One of the wildest on record.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/2134209143id30328gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamin"
-    },
-    {
-      "title": "Lossless Scaling frame generation 4.0 arrives on Linux with a big upgrade to lsfg-vk",
-      "link": "https://www.gamingonlinux.com/2026/12/lossless-scaling-frame-generation-4-0-arrives-on-linux-with-a-big-upgrade-to-lsfg-vk/",
-      "published": "Tue, 22 Dec 2026 12:07:48 +0000",
-      "snippet": "The popular Lossless Scaling Windows app recently had a big 4.0 release, and the lsfg-vk project just got upgraded to bring the upgrades to Linux.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/119426533id30475gol.webp\" alt /></p><p>Read the full article on <a href=\"https:"
     }
   ]
 }
