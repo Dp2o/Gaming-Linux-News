@@ -2,9 +2,15 @@
   "_meta": {
     "license": "CC-BY-4.0",
     "source": "Linux Gaming Feed",
-    "updated_at": "2027-01-02T03:08:50.323717"
+    "updated_at": "2027-01-02T10:24:47.679321"
   },
   "data": [
+    {
+      "title": "Steam Survey for December 2026 is out, Linux ends on 4.4%",
+      "link": "https://www.gamingonlinux.com/2027/01/steam-survey-for-december-2026-is-out-linux-ends-on-4-4-percent/",
+      "published": "Sat, 02 Jan 2027 09:42:49 +0000",
+      "snippet": "Valve just published the results of the Steam Hardware and Software Survey for December 2026, showing the Linux user share ending the year on a nice high.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/195305404id30502gol.webp\" alt /></p><p>Read the full article on <a href"
+    },
     {
       "title": "FNA dev Ethan Lee gets a whole bunch of Linux games ready for Steam Frame",
       "link": "https://www.gamingonlinux.com/2026/12/fna-dev-ethan-lee-gets-a-whole-bunch-of-linux-games-ready-for-steam-frame/",
@@ -88,12 +94,6 @@
       "link": "https://www.gamingonlinux.com/2026/12/peel-apart-the-entire-planet-in-the-upcoming-co-op-incremental-peel-the-earth/",
       "published": "Wed, 30 Dec 2026 10:52:31 +0000",
       "snippet": "Peel the Earth is an amusing sounding co-op incremental game, where you're tasked with stripping away the land from the entire planet.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1461390742id30488gol.webp\" alt /></p><p>Read the full article on <a href=\"https://www.gamin"
-    },
-    {
-      "title": "The Rebels is a free pocket-sized colony builder about the American Revolutionary War",
-      "link": "https://www.gamingonlinux.com/2026/12/the-rebels-is-a-free-pocket-sized-colony-builder-about-the-american-revolutionary-war/",
-      "published": "Wed, 30 Dec 2026 10:31:12 +0000",
-      "snippet": "Made originally for the Godot Wild Jam #100, The Rebels looks like a great addition to your library if you like strategy colony sims and it's free.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/432510185id30487gol.webp\" alt /></p><p>Read the full article on <a href=\"https"
     }
   ]
 }
